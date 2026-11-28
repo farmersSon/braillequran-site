@@ -13,3 +13,6 @@ Thumbs.db
 
 # Hugo lock
 .hugo_build.lock
+
+# Local planning notes, kept out of the repo on purpose
+/docs/
