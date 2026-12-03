@@ -5,7 +5,7 @@ description: "BrailleQuran – Barrierefreie Koran-Ressourcen"
 
 {{< ar >}}رَبِّ يَسِّرْ وَلَا تُعَسِّرْ، رَبِّ تَمِّمْ بِالْخَيْرِ{{< /ar >}}\
 *Rabbi yessir velâ tuassir, Rabbi temmim bil-hayr.*\
-Mein Herr, mach es leicht und mach es nicht schwer. Mein Herr, vollende es im Guten.
+Mein Herr! Erleichtere es mir, erschwere es nicht. Mein Herr, lass es gut enden.
 
 [Vorwort: Warum BrailleQuran?](/de/onsoz)
 

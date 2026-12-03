@@ -6,7 +6,7 @@ description: "BrailleQuran – Erişilebilir Kur'an Kaynakları"
 
 {{< ar >}}رَبِّ يَسِّرْ وَلَا تُعَسِّرْ، رَبِّ تَمِّمْ بِالْخَيْرِ{{< /ar >}}\
 *Rabbi yessir velâ tuassir, Rabbi temmim bil-hayr.*\
-Rabbim, kolaylaştır, zorlaştırma. Rabbim, hayırla tamamla.
+Rabbim! İşimi kolaylaştır, zorlaştırma. Rabbim! İşimi hayırla tamamla.
 
 [Önsöz: Niye Braillequran?](/tr/onsoz)
 
