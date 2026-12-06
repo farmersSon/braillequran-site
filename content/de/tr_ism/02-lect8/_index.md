@@ -1,5 +1,5 @@
 ---
-reviewed: false
+reviewed: true
 draft: false
 weight: 8
 title: 'Lektion 8: Ta Marbuta (rundes Ta)'

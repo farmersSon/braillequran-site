@@ -1,5 +1,5 @@
 ---
-reviewed: false
+reviewed: true
 draft: false
 weight: 1
 title: 'Lektion 1: Arabische Buchstaben'

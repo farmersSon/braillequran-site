@@ -1,5 +1,5 @@
 ---
-reviewed: false
+reviewed: true
 draft: false
 weight: 4
 title: 'Lektion 4: Sukun und Schadda'

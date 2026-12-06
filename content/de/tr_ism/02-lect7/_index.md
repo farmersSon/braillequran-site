@@ -1,5 +1,5 @@
 ---
-reviewed: false
+reviewed: true
 draft: false
 weight: 7
 title: 'Lektion 7: Tanwin'
@@ -11,11 +11,11 @@ Tanwin bedeutet Nunation. Es kommt nur am Wortende vor und zeigt an, dass das Wo
 
 ## Fatha-Tanwin
 
-Fatha-Tanwin: (Doppel-Fatha) Das Zeichen ([اً]) ⠁⠆(Punkte 2 3). Wenn der vorangehende Buchstabe emphatisch ist, wird das Wort mit 'an' abgeschlossen, wenn nicht-emphatisch mit 'en'.
+Fatha-Tanwin: (Doppel-Fatha) Die Zeichen ([اً]) ⠁⠆(Punkt 1, danach Punkte 2 3). Wenn der vorangehende Buchstabe emphatisch ist, wird das Wort mit 'an' abgeschlossen, wenn nicht-emphatisch mit 'en'.
 
 #### Hinweis
 
-In einigen Absätzen wurden in der Braille-Ausgabe des Elif-Juz Wörter geschrieben, die nicht zum Thema gehören. Um auf diesen Punkt aufmerksam zu machen und zugleich die Anordnung in der Braille-Ausgabe nicht zu stören, wurde das in diesem Fall arabisch geschriebene Wort gelb markiert.
+In einigen Absätzen wurden in der Braille-Ausgabe des Elif-Juz Wörter geschrieben, die nicht zum Thema der Lektion gehören. Um auf diesen Punkt aufmerksam zu machen und zugleich die Anordnung in der Braille-Ausgabe nicht zu stören, wurde das in diesem Fall arabisch geschriebene Wort gelb markiert.
 
 ### Fatha-Tanwin Beispiele
 

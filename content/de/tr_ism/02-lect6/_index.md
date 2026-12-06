@@ -1,5 +1,5 @@
 ---
-reviewed: false
+reviewed: true
 draft: false
 weight: 6
 title: 'Lektion 6: Hamza-Varianten'
@@ -23,7 +23,7 @@ werden so dargestellt. Alle werden je nach Vokalisierung als 'e', 'i' oder 'u' a
 
 1.  Im Arabischen wird die Hamza je nach Situation über oder unter das Alif geschrieben. Zur leichteren Lesbarkeit wird dieser Unterschied im Braille-Alphabet nicht berücksichtigt und wie oben angegeben geschrieben.
 
-2.  In einigen Absätzen wurden in der Braille-Ausgabe des Elif-Juz Wörter geschrieben, die nicht zum Thema gehören. Um auf diesen Punkt aufmerksam zu machen und zugleich die Anordnung in der Braille-Ausgabe nicht zu stören, wurde das in diesem Fall arabisch geschriebene Wort gelb markiert.
+2.  In einigen Absätzen wurden in der Braille-Ausgabe des Elif-Juz Wörter geschrieben, die nicht zum Thema der Lektion gehören. Um auf diesen Punkt aufmerksam zu machen und zugleich die Anordnung in der Braille-Ausgabe nicht zu stören, wurde das in diesem Fall arabisch geschriebene Wort gelb markiert.
 
 ### Hamza-Alif Beispiele
 

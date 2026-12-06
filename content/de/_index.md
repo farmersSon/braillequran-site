@@ -1,5 +1,5 @@
 ---
-reviewed: false
+reviewed: true
 description: "BrailleQuran – Barrierefreie Koran-Ressourcen"
 ---
 

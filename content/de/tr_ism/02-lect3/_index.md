@@ -1,5 +1,5 @@
 ---
-reviewed: false
+reviewed: true
 draft: false
 weight: 3
 title: 'Lektion 3: Vokalisierungszeichen'

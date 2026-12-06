@@ -1,5 +1,5 @@
 ---
-reviewed: false
+reviewed: true
 draft: false
 weight: 5
 title: 'Lektion 5: Dehnungen (Madd)'

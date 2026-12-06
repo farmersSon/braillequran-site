@@ -1,5 +1,5 @@
 ---
-reviewed: false
+reviewed: true
 draft: false
 weight: 9
 title: 'Lektion 9: Alif-Dehnungen'
