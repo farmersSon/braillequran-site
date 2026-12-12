@@ -31,7 +31,5 @@ summary: "Braille Kur'an okuma kuralları: yön, hareke yazımı ve önemli notl
 
 - Türkiye'de kulanılan Arap Braille sisteminde med harflerin önnüne aynı
   cinsten olan harekeler yazılmamaktadır. Mushaflarda ise harekeler
-  mevcutur. Bu fark ayriyeten onuncu derste
-  ([\[ders10\]](#ders10){reference-type="ref" reference="ders10"})
-  bulunmaktadır. Misal:
- [في اَلدّينِ] -> 
+  mevcutur. Misal:
+ [في اَلدّينِ]  

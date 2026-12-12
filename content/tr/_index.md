@@ -1,22 +1,19 @@
 ---
 reviewed: true
-title: "Hoş Geldiniz"
-description: "BrailleQuran – Erişilebilir Kur'an Kaynakları"
+title: "Ana Sayfa"
 ---
 
 {{< ar >}}رَبِّ يَسِّرْ وَلَا تُعَسِّرْ، رَبِّ تَمِّمْ بِالْخَيْرِ{{< /ar >}}\
 *Rabbi yessir velâ tuassir, Rabbi temmim bil-hayr.*\
 Rabbim! İşimi kolaylaştır, zorlaştırma. Rabbim! İşimi hayırla tamamla.
 
-[Önsöz: Niye Braillequran?](/tr/onsoz)
+[Niye Braillequran?](/tr/onsoz)
 
 ## Giriş
 
 Burda özellikle Türkiye'de kullanılan Kuran Braille alfabesi ve
 işaretlerini göstermektedir. Türkiye'de kullanılan Arapça Braille
-sistemi altı noktalı sistemi esas almıştır. Sekiz noktalı Braille
-sistemi söz konusu değildir. Altı noktalı Braille sistem aşağıda
-belirtilen şekildedir. 
+sistemi altı noktalı sistemi esas almıştır. 
 
 ### Dersler
 

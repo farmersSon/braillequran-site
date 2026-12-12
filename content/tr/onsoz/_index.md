@@ -2,7 +2,7 @@
 reviewed: true
 draft: false
 title: 'Önsöz'
-summary: "Braillequran'ın amacı: görme engellilerin Kur'an'ı Braille ile öğrenebilmesi."
+summary: "Ummu Mektum Academy'in amacı: görme engellilerin Kur'an'ı Braille ile öğrenebilmesi."
 ---
 ## Niye Braillequran? 
 
@@ -18,7 +18,7 @@ beytine selat ve selam olsun.\
 Bu sayfada Braille sistemi gösterilmektedir. Kuran´ı Kerimlerin
 Braille baskılarında Elif cüz mevcut olsa bile, her zaman onu öğretecek
 Braille diline hakim ehil bir eğitmen bulunmaya bilinir. Ayrıca her
-dilde Braille Elif cüz bulunmamaktadır. Nitekim bu kitapcıkta gösterilen
+dilde Braille Elif cüz bulunmamaktadır. Nitekim bu sayfada gösterilen
 ve öğretilen Kur'an Braille sistemi görme yeteneğine sahip kişilere göre
 yani hem görme engellilere yardımcı olmak hemde kendi kendine Braille
 Kur'an öğrenebilmek için hazırlanmıştır. Bu konuda gören bir eğitimci
@@ -32,7 +32,7 @@ Akabinde soruşturup en iyi ihtimal bir eğitmen bulucak veya kendi
 kendine öğrenmeye gayret edecektir. Öğrenci kendi kendine öğrenemez veya
 görme engelli bir eğitmen bulamaz ise belkide Kuran ile olan muhabbeti
 zarar görecektir. Ayrıca ülkelere göre farklı Braille sistemler
-kullanılmaktadır. Bu kitapcıkta hem Türkiye'de hemde Suudi Arabistan ve
+kullanılmaktadır. Bu sayfada hem Türkiye'de hemde Suudi Arabistan ve
 Kuveyt'de kullanılan iki farklı sistem gösterilmektedir. İkinci sistem
 örneğin Mescid-i Nebevi'de bulunan mushaflarda kullanılmaktadır.
 

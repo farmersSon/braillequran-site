@@ -1,5 +1,5 @@
 baseURL: "https://umektumacademy.com"
-title: "Braille Quran"
+title: "Ummu Mektum Academy"
 theme: "ananke"
 enableGitInfo: true
 
@@ -13,14 +13,14 @@ languages:
   en:
     label: English
     weight: 1
-    title: "Braille Quran"
+    title: "Ummu Maktoom Academy"
     contentDir: content/en
     params:
-      description: "Braille Quran – Accessible Quran Resources"
+      description: "Learn to read the Holy Qur'an in Braille"
   tr:
     label: Türkçe
     weight: 2
-    title: "Braille Kur'an – Görme Engelliler İçin Kur'an Kaynakları"
+    title: "Ümmü Mektum Akademi"
     contentDir: content/tr
     params:
       description: "Braille Quran – Erişilebilir Kur'an Kaynakları"
