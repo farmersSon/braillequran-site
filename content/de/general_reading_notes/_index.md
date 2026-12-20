@@ -32,6 +32,5 @@ summary: "Regeln zum Lesen des Korans in Braille: Leserichtung, Schreibung der V
 
 - Im in der Türkei verwendeten arabischen Braille-System werden vor den Madd-Buchstaben
   keine Vokalzeichen derselben Art geschrieben. In den Mushafs sind die Vokalzeichen
-  hingegen vorhanden. Dieser Unterschied wird außerdem in der zehnten Lektion
-  ([\[ders10\]](#ders10){reference-type="ref" reference="ders10"}) behandelt. Beispiel:
- [في اَلدّينِ] -> 
+  hingegen vorhanden. Beispiel:
+ [في اَلدّينِ]  

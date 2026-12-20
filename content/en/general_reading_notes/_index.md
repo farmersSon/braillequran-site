@@ -29,7 +29,5 @@ summary: "Quran Braille reading rules: direction, vowel writing and important no
   In both differences the system currently available in Türkiye is preferred.
 
 - In the Arabic Braille system used in Türkiye, vowels of the same kind are not written
-  before the Madd letters. In the mushafs, however, the vowels are present. This
-  difference is also covered in the tenth lesson
-  ([\[ders10\]](#ders10){reference-type="ref" reference="ders10"}). Example:
- [في اَلدّينِ] -> 
+  before the Madd letters. In the mushafs, however, the vowels are present. Example:
+ [في اَلدّينِ]  

@@ -2,9 +2,9 @@
 reviewed: true
 draft: false
 title: 'Önsöz'
-summary: "Ummu Mektum Academy'in amacı: görme engellilerin Kur'an'ı Braille ile öğrenebilmesi."
+summary: "Ümmü Mektum Akademi'nin amacı: görme engellilerin Kur'an'ı Braille ile öğrenebilmesi."
 ---
-## Niye Braillequran? 
+## Niye Braillequran?
 
 Rahman ve Rahim olan Allah'ın adıyla, Hamd, tüm alemlerin Rabbi olan
 Allah'a mahsustur. Peygamber efendimize (sav.), onun ashabına ve ehli
@@ -15,39 +15,36 @@ beytine selat ve selam olsun.\
 4- O, insana kalemle yazmayı öğretti.\
 5- İnsana bilmediğini öğretti. [^1]
 
-Bu sayfada Braille sistemi gösterilmektedir. Kuran´ı Kerimlerin
-Braille baskılarında Elif cüz mevcut olsa bile, her zaman onu öğretecek
-Braille diline hakim ehil bir eğitmen bulunmaya bilinir. Ayrıca her
-dilde Braille Elif cüz bulunmamaktadır. Nitekim bu sayfada gösterilen
-ve öğretilen Kur'an Braille sistemi görme yeteneğine sahip kişilere göre
-yani hem görme engellilere yardımcı olmak hemde kendi kendine Braille
-Kur'an öğrenebilmek için hazırlanmıştır. Bu konuda gören bir eğitimci
-görme engelli olan bir eğitimciyi tebdil edemeyecektir. Fakat görme
-engelli eğitimci bulunamadığı durummlarda gözleri tamamiyle gören bir
-eğitimci görme engelli öğrenciye Kur'an okumaya sağlayabilir. Kur'an-ı
-Kerim dünya çapında değişik kurumlar tarafından dağıtılıyor. Görme
-engeli bulunan bir öğrenci Braille Dilinde hazırlanan Kur'an mushafına
-sahip olsa bile, 'Kur'an-ı nasıl okuyabilirim ' diye kendine soracaktır.
-Akabinde soruşturup en iyi ihtimal bir eğitmen bulucak veya kendi
-kendine öğrenmeye gayret edecektir. Öğrenci kendi kendine öğrenemez veya
-görme engelli bir eğitmen bulamaz ise belkide Kuran ile olan muhabbeti
-zarar görecektir. Ayrıca ülkelere göre farklı Braille sistemler
-kullanılmaktadır. Bu sayfada hem Türkiye'de hemde Suudi Arabistan ve
-Kuveyt'de kullanılan iki farklı sistem gösterilmektedir. İkinci sistem
-örneğin Mescid-i Nebevi'de bulunan mushaflarda kullanılmaktadır.
+Bu sayfalarda Kur'an-ı Kerim'de kullanılan Braille sistemi gösterilmektedir.
+Kur'an-ı Kerim, okunması için bir kılavuz içermez ve genellikle **kılavuz olmadan** dağıtılır.
+Bu kılavuz aynı zamanda **Elif cüzü** olarak da bilinir.
+Bir kimse Kur'an-ı Kerim'i okumayı öğrenmek isterse ya kendi kendine çalışabilir, ya bir Braille Elif cüzü kullanabilir ya da nitelikli bir öğretmen bulabilir.
+Kendi kendine çalışmak çoğu kişi için fazla karmaşık olabilir, ancak imkânsız değildir.
+Braille Elif cüzü her dilde mevcut değildir; ayrıca hangi kuruluşun dağıttığının da bilinmesi gerekir.
+Nitelikli bir öğretmen hem Braille'i hem de Kur'an okumayı bizzat bilmelidir. Bu da görme engelli öğrenci ile öğretmen için materyallerin aynı içeriği taşıması gerektiği anlamına gelir. En yaygın olanı üçüncü seçenektir.
+Üç seçenek de herhangi bir nedenle mümkün olmazsa, bu durum uzun vadede Kur'an'la olan bağın hiç oluşmamasına yol açabilir.
 
-İnşaallah bu çalışma daha fazla görme engelli kardeşlere ulaşıp
-kendilerinin Kur'an öğrenmelerine vesile olup, ümmet-i Muhammede (sav)
-büyük faydalarda ve katkıda bulunur.
+Kur'an-ı Kerim dünyanın çeşitli kuruluşları tarafından uluslararası düzeyde dağıtılmaktadır. Ancak Braille terminolojisinde farklılıklar vardır.
 
-Bu çalışmada emeği geçen herkese şükranlarımı sunmak istiyorum. Eşim
-Zeynep Hanımefendi defaatlarca kitabcığı inceleyerek tavsiye ve
-önerilerde bulundu. İsmail Çakıcı Hocam kendi yazdığı Braille Elif cüzü
-birinci bölümün tamamı bu kitaba aktarıldı. Engelliler Sorumlusu Zehra
-Alver Hanımefendi Ummu Mektum görme engelliler için Kuran ve Dini Ders
-çalışmalarında İsmail hoca ile bizleri tanıştırıp desteklerini hiç bir
-zaman esirgemedi Ayrıca bu kitabın baskısı ve düzeltmesi ile ilgilenen
-Habib Yazıcı Hocam ve Sunay Dibek kardeşime şükranlarımı sunarım. Allah
-hepinizden razı olsun!
+Ümmü Mektum Akademi'nin amacı bu boşlukları şu şekilde kapatmaktır:
+
+* Materyalleri birden fazla dilde sunmak.
+* Farklı terminolojileri açıklamak.
+* Açık kaynak yaklaşımıyla katılımı teşvik etmek.
+* Erişilebilirliği bir zorunluluk olarak yerleştirmek.
+
+İnşaallah bu çalışma daha fazla görme engelli kardeşe ulaşır, onların Kur'an'ı öğrenmesine vesile olur ve Muhammed'in (sav.) ümmetine büyük fayda sağlar.
+
+Bu çalışmaya emeği geçen herkese şükranlarımı sunmak istiyorum. Eşim Zeynep metni defalarca inceledi ve önerilerde bulundu.
+Ayrıca bize Elif cüzünü bu amaçla kullanmamız için izin veren ve bizzat Türkiye'de Kur'an-ı Kerim okumayı öğreten İsmail Çakıcı Hocam'a büyük şükranlarımı sunarım. Elif cüzünün ilk bölümü tamamen bu sayfada yer almaktadır.
+
+Zehra Alver Hanımefendi, engellilerden sorumlu kişi olarak Ümmü Mektum Akademi'nde görme engelliler için yürütülen Kur'an ve dini ders çalışmalarında bizleri İsmail Çakıcı Hocam'la tanıştırdı ve desteğini hiçbir zaman esirgemedi.
+
+Ayrıca şükranlarımı sunarım:
+
+* Metinlerin basımı ve düzeltmesini üstlenen Habib Yazıcı Hocam ve Sunay Dibek kardeşim.
+* Web sitesi hakkında değerli görüşlerini paylaşan herkes.
+
+**Allah hepinizden razı olsun!**
 
 [^1]: {{< ar >}}سورة العلق 1-5{{< /ar >}}

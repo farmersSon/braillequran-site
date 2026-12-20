@@ -13,7 +13,7 @@ languages:
   en:
     label: English
     weight: 1
-    title: "Ummu Maktoom Academy"
+    title: "Ummu Mektum Academy"
     contentDir: content/en
     params:
       description: "Learn to read the Holy Qur'an in Braille"
@@ -23,22 +23,21 @@ languages:
     title: "Ümmü Mektum Akademi"
     contentDir: content/tr
     params:
-      description: "Braille Quran – Erişilebilir Kur'an Kaynakları"
+      description: "Kur'an-ı Kerim'i Braille alfabesiyle okumayı öğrenin"
   de:
     label: Deutsch
     weight: 3
-    title: "Braille Quran"
+    title: "Ummu Mektum Akademie"
     contentDir: content/de
     params:
-      description: "Braille Quran – Barrierefreie Koran-Ressourcen"
+      description: "Den Heiligen Koran in Braille lesen lernen"
   fr:
     label: Français
     weight: 4
-    title: "Braille Quran"
+    title: "Académie Ummu Mektum"
     contentDir: content/fr
     params:
-
-      description: "Braille Quran – Ressources Coraniques Accessibles"
+      description: "Apprenez à lire le Saint Coran en Braille"
 
 params:
   background_color_class: "bg-dark-blue"

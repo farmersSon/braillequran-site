@@ -1,8 +1,8 @@
 ---
-reviewed: false
+reviewed: true
 draft: false
 title: 'Vorwort'
-summary: "Das Ziel von BrailleQuran: Sehbehinderten zu ermöglichen, den Koran mit Braille zu lernen."
+summary: "Das Ziel der Ummu Mektum Akademie: Sehbehinderten zu ermöglichen, den Koran mit Braille zu lernen."
 ---
 ## Warum BrailleQuran?
 
@@ -15,38 +15,44 @@ Gefährten und seiner Familie.\
 4- Der das Schreiben mit dem Stift gelehrt hat.\
 5- Den Menschen gelehrt hat, was er nicht wusste. [^1]
 
-Auf dieser Seite wird das Braille-System gezeigt. Auch wenn in den Braille-Ausgaben des
-Edlen Korans der Elif-Juz vorhanden ist, findet sich nicht immer ein geeigneter Lehrer,
-der der Braille-Sprache mächtig ist und sie lehren kann. Außerdem gibt es nicht in jeder
-Sprache einen Braille-Elif-Juz. In der Tat wurde das in diesem Büchlein gezeigte und
-gelehrte Koran-Braille-System für sehende Personen vorbereitet, also sowohl um
-Sehbehinderten zu helfen als auch um selbstständig Koran-Braille lernen zu können. In
-dieser Hinsicht kann ein sehender Lehrer einen sehbehinderten Lehrer nicht ersetzen.
-Doch in Fällen, in denen kein sehbehinderter Lehrer gefunden werden kann, kann ein
-vollständig sehender Lehrer einem sehbehinderten Schüler ermöglichen, den Koran zu lesen.
-Der Edle Koran wird weltweit von verschiedenen Einrichtungen verteilt. Selbst wenn ein
-sehbehinderter Schüler einen in Braille vorbereiteten Koran-Mushaf besitzt, wird er sich
-fragen: "Wie kann ich den Koran lesen?" Daraufhin wird er sich erkundigen und im besten
-Fall einen Lehrer finden oder sich bemühen, selbstständig zu lernen. Wenn der Schüler
-nicht selbstständig lernen kann oder keinen sehbehinderten Lehrer findet, könnte seine
-Verbundenheit mit dem Koran vielleicht Schaden nehmen. Darüber hinaus werden in den
-verschiedenen Ländern unterschiedliche Braille-Systeme verwendet. In diesem Büchlein
-werden zwei verschiedene Systeme gezeigt: das in der Türkei und das in Saudi-Arabien und
-Kuwait verwendete. Das zweite System wird beispielsweise in den Mushafs verwendet, die
-sich in der Prophetenmoschee (Masdschid an-Nabawi) befinden.
+Auf diesen Seiten wird das Braille-System gezeigt, welches im Edlen Koran Verwendung findet.
+Der Edle Koran enthält keine Anleitung zum Lesen desselben und er wird in der Regel **ohne Anleitung** verteilt.
+Diese Anleitung wird auch als **Elif-Juz** bezeichnet.
+Möchte jemand den Edlen Koran lesen lernen, so bleibt ihm entweder das Selbststudium, ein Braille-Elif-Juz oder ein qualifizierter Lehrer.
+Das Selbststudium dürfte zu komplex für die Meisten sein, wenngleich es nicht unmöglich ist.
+Ein Braille-Elif-Juz ist nicht in jeder Sprache verfügbar, zumal auch bekannt sein muss, welche Organisation ihn verteilt.
+Ein qualifizierter Lehrer muss sowohl die Blindenschrift als auch das Koranlesen selbst beherrschen. Dies impliziert auch, dass die Materialien sowohl für den blinden Schüler als auch für den Lehrer den gleichen Inhalt enthalten müssen. Am gängigsten ist die dritte Option.
+Kommen alle drei Optionen, aus welchen Gründen auch immer, nicht in Frage, kann sich dies langfristig negativ auf die Verbindung zum Edlen Koran auswirken, da diese gar nicht erst entsteht.
 
-So Gott will, wird diese Arbeit mehr sehbehinderte Geschwister erreichen, ein Mittel
-dafür sein, dass sie den Koran lernen, und der Umma Muhammads (Friede sei mit ihm) großen
-Nutzen und Beitrag bringen.
+Der Edle Koran wird international von verschiedenen Organisationen verteilt. Jedoch gibt es Unterschiede in der Braille-Nomenklatur.
+
+Das Ziel der Ummu Mektum Akademie ist es, diese Lücken zu schließen, indem
+
+* Die Materialien in mehreren Sprachen zur Verfügung gestellt werden.
+* Verschiedene Nomenklaturen erläutert werden.
+* Durch den Open-Source-Ansatz eine Beteiligung angeregt wird.
+* Barrierefreiheit als Must-have etabliert wird.
+
+So Allah will, wird diese Arbeit mehr blinde Geschwister erreichen und dazu beitragen,
+dass sie den Koran lernen, und der Umma Muhammads (Friede sei mit ihm) großen
+Nutzen bringen.
 
 Ich möchte allen, die zu dieser Arbeit beigetragen haben, meinen Dank aussprechen. Meine
-Frau, Frau Zeynep, hat das Büchlein viele Male durchgesehen und Ratschläge und Vorschläge
-gegeben. Der gesamte erste Teil des von meinem Lehrer İsmail Çakıcı selbst geschriebenen
-Braille-Elif-Juz wurde in dieses Buch übernommen. Frau Zehra Alver, die Beauftragte für
+Frau Zeynep hat den Text viele Male durchgesehen und Vorschläge
+gegeben.
+Ein großer Dank gilt ebenfalls Herrn İsmail Çakıcı, der uns die Erlaubnis gab, seinen Elif-Juz für diesen Zweck zu verwenden und selbst in der Türkei den Edlen Koran lesen lehrt. Der erste Teil seines Elif-Juz ist vollständig auf dieser Seite enthalten.
+
+Frau Zehra Alver, die Beauftragte für
 Behinderte, hat uns bei den Koran- und Religionsunterrichtsarbeiten für Sehbehinderte bei
-Ummu Mektum mit İsmail hoca bekannt gemacht und ihre Unterstützung nie verweigert. Auch
-meinem Lehrer Habib Yazıcı und meinem Bruder Sunay Dibek, die sich um den Druck und die
-Korrektur dieses Buches gekümmert haben, spreche ich meinen Dank aus. Möge Allah mit euch
-allen zufrieden sein!
+der Ummu Mektum Akademie mit Herrn İsmail Çakıcı bekannt gemacht und ihre Unterstützung stets gewährt.
+
+Weiterhin danke ich:
+
+* Habib Yazıcı und Sunay Dibek für den Druck und die Korrektur der Texte.
+* Allen anderen für wertvolle Hinweise zur Webseite.
+
+
+**Möge Allah mit euch
+allen zufrieden sein!**
 
 [^1]: {{< ar >}}سورة العلق 1-5{{< /ar >}}

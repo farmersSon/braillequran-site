@@ -4,13 +4,13 @@ main:
     weight: 1
   - name: Notes de lecture Braille arabe
     pageRef: /general_reading_notes
-    weight: 5
+    weight: 4
   - name: Points Braille
     pageRef: /braille_dots
-    weight: 4
+    weight: 8
   - name: Tous les symboles Braille
     pageRef: /all_symbols
     weight: 7
   - name: Système koweïtien
     pageRef: /kuwaiti_system
-    weight: 8
+    weight: 6

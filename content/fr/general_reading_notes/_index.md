@@ -31,6 +31,5 @@ summary: "Règles de lecture du Coran en Braille : sens de lecture, écriture de
 
 - Dans le système Braille arabe utilisé en Turquie, les voyelles de même nature ne sont
   pas écrites avant les lettres d'allongement (Madd). Dans les mushafs, en revanche, les
-  voyelles sont présentes. Cette différence est également traitée dans la dixième leçon
-  ([\[ders10\]](#ders10){reference-type="ref" reference="ders10"}). Exemple :
- [في اَلدّينِ] -> 
+  voyelles sont présentes. Exemple :
+ [في اَلدّينِ]  

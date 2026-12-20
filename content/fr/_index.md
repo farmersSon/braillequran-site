@@ -1,20 +1,18 @@
 ---
 reviewed: false
-description: "BrailleQuran – Ressources Coraniques Accessibles"
+title: "Accueil"
 ---
 
 {{< ar >}}رَبِّ يَسِّرْ وَلَا تُعَسِّرْ، رَبِّ تَمِّمْ بِالْخَيْرِ{{< /ar >}}\
 *Rabbi yessir velâ tuassir, Rabbi temmim bil-hayr.*\
 Mon Seigneur ! Facilite-le-moi, ne le rends pas difficile. Mon Seigneur, fais que cela se termine bien.
 
-[Préface : Pourquoi BrailleQuran ?](/fr/onsoz)
+[Pourquoi BrailleQuran ?](/fr/onsoz)
 
 ## Introduction
 
 Ceci montre en particulier l'alphabet Braille coranique et ses signes utilisés en
 Turquie. Le système Braille arabe utilisé en Turquie repose sur le système à six points.
-Le système Braille à huit points n'est pas employé. Le système Braille à six points est
-tel qu'indiqué ci-dessous.
 
 ### Leçons
 

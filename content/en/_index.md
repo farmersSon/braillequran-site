@@ -1,17 +1,17 @@
 ---
 reviewed: false
-description: "BrailleQuran – Accessible Quran Resources"
+title: "Home"
 ---
 
 {{< ar >}}رَبِّ يَسِّرْ وَلَا تُعَسِّرْ، رَبِّ تَمِّمْ بِالْخَيْرِ{{< /ar >}}\
 *Rabbi yessir velâ tuassir, Rabbi temmim bil-hayr.*\
 My Lord! Make it easy for me, do not make it difficult. My Lord, let it end well.
 
-[Preface: Why BrailleQuran?](/en/onsoz)
+[Why BrailleQuran?](/en/onsoz)
 
 ## Introduction
 
-This shows in particular the Quran Braille alphabet and signs used in Türkiye. The Arabic Braille system used in Türkiye is based on the six-dot system. The eight-dot Braille system is not used. The six-dot Braille system is as described below.
+This shows in particular the Quran Braille alphabet and signs used in Türkiye. The Arabic Braille system used in Türkiye is based on the six-dot system.
 
 ### Lessons
 
