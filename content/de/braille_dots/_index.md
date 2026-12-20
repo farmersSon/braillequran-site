@@ -5,4 +5,4 @@ title: 'Braille-Punkte'
 summary: "Das Braille-Sechs-Punkte-System und die Tabelle der Punktnummerierung."
 ---
 
-{{< datatable src="braille_dots/dots" headers="Beschreibung|Form" >}}
+{{< datatable src="braille_dots/dots.de" headers="Beschreibung|Form" >}}
