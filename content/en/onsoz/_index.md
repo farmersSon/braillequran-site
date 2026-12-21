@@ -36,7 +36,7 @@ The aim of Ummu Mektum Academy is to close these gaps by
 God willing, this work will reach more blind brothers and sisters, help them learn the Quran, and bring great benefit to the Ummah of Muhammad (peace be upon him).
 
 I would like to express my gratitude to everyone who contributed to this work. My wife Zeynep reviewed the text many times and offered suggestions.
-Special thanks also go to Mr. İsmail Çakıcı, who gave us permission to use his Elif-Juz for this purpose and who himself teaches reading the Noble Quran in Türkiye. The first part of his Elif-Juz is reproduced in full on this page.
+Special thanks also go to Mr. İsmail Çakıcı, who gave us permission to use his Elif-Juz for this purpose and who himself teaches reading the Noble Quran in Turkey. The first part of his Elif-Juz is reproduced in full on this page.
 
 Mrs. Zehra Alver, the officer for persons with disabilities, introduced us to Mr. İsmail Çakıcı through the work on Quran and religious education for the visually impaired at Ummu Mektum Academy, and has never withheld her support.
 

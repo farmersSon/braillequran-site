@@ -17,7 +17,7 @@ summary: "Quran Braille reading rules: direction, vowel writing and important no
 - In Arabic, the shape of a letter changes according to its position in a word. In
   Braille, however, each letter *always* has a single shape.
 
-- The mushafs available in Türkiye differ in a few respects from, for example, the
+- The mushafs available in Turkey differ in a few respects from, for example, the
   mushafs used in Saudi Arabia. The following differences are important in the coming
   lessons:
 
@@ -26,8 +26,8 @@ summary: "Quran Braille reading rules: direction, vowel writing and important no
 
   2.  The use of the Hamza-Alif instead of the Hamza
 
-  In both differences the system currently available in Türkiye is preferred.
+  In both differences the system currently available in Turkey is preferred.
 
-- In the Arabic Braille system used in Türkiye, vowels of the same kind are not written
+- In the Arabic Braille system used in Turkey, vowels of the same kind are not written
   before the Madd letters. In the mushafs, however, the vowels are present. Example:
  [في اَلدّينِ]  

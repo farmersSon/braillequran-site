@@ -57,5 +57,5 @@ the Waw-Alif elongation is not used in the Arabic system. An Alif is written ins
 
 ## Pause Signs
 
-Compared with the Braille system used in Türkiye, the Arabic system does not have
+Compared with the Braille system used in Turkey, the Arabic system does not have
 detailed pause signs. The following pause signs exist in the Arabic system:

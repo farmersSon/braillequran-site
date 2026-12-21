@@ -11,7 +11,7 @@ My Lord! Make it easy for me, do not make it difficult. My Lord, let it end well
 
 ## Introduction
 
-This shows in particular the Quran Braille alphabet and signs used in Türkiye. The Arabic Braille system used in Türkiye is based on the six-dot system.
+This shows in particular the Quran Braille alphabet and signs used in Turkey. The Arabic Braille system used in Turkey is based on the six-dot system.
 
 ### Lessons
 
