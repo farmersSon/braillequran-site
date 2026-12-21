@@ -31,46 +31,4 @@
     {{ end }}
   </ul>
 </div>
-<script>
-(function(){
-  document.querySelectorAll('[data-lang-menu]').forEach(function(wrap){
-    var btn = wrap.querySelector('button');
-    var menu = wrap.querySelector('[role="menu"]');
-    var items = menu.querySelectorAll('[role="menuitem"]');
-
-    menu.addEventListener('click', function(e){
-      var link = e.target.closest('[data-lang]');
-      if(link){
-        try { localStorage.setItem('preferred-lang', link.getAttribute('data-lang')); } catch (err) {}
-      }
-    });
-
-    function open(){
-      btn.setAttribute('aria-expanded','true');
-      menu.style.display='block';
-      items[0].focus();
-    }
-    function close(){
-      btn.setAttribute('aria-expanded','false');
-      menu.style.display='none';
-      btn.focus();
-    }
-
-    btn.addEventListener('click', function(){
-      btn.getAttribute('aria-expanded')==='true' ? close() : open();
-    });
-
-    menu.addEventListener('keydown', function(e){
-      var idx = Array.prototype.indexOf.call(items, document.activeElement);
-      if(e.key==='ArrowDown'){ e.preventDefault(); items[(idx+1)%items.length].focus(); }
-      else if(e.key==='ArrowUp'){ e.preventDefault(); items[(idx-1+items.length)%items.length].focus(); }
-      else if(e.key==='Escape'){ close(); }
-    });
-
-    document.addEventListener('click', function(e){
-      if(!wrap.contains(e.target)) { menu.style.display='none'; btn.setAttribute('aria-expanded','false'); }
-    });
-  });
-})();
-</script>
 {{ end }}
