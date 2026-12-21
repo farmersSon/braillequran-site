@@ -1,0 +1,62 @@
+[share]
+other = "Shpërndaj"
+
+[share_twitter]
+other = "Shpërndaj në X"
+
+[share_facebook]
+other = "Shpërndaj në Facebook"
+
+[share_linkedin]
+other = "Shpërndaj në LinkedIn"
+
+[share_email]
+other = "Shpërndaj me email"
+
+[email]
+other = "Email"
+
+[language_menu]
+other = "Zgjidh gjuhën"
+
+[open_menu]
+other = "Hap menynë"
+
+[close_menu]
+other = "Mbyll menynë"
+
+[activate_dark]
+other = "Aktivizo modalitetin e errët"
+
+[deactivate_dark]
+other = "Çaktivizo modalitetin e errët"
+
+[show_list]
+other = "Shfaq si listë"
+
+[show_table]
+other = "Shfaq si tabelë"
+
+[lesson_nav]
+other = "Navigimi i mësimeve"
+
+[prev_lesson]
+other = "Mësimi i mëparshëm"
+
+[next_lesson]
+other = "Mësimi tjetër"
+
+[resume_lesson]
+other = "Vazhdo aty ku e le"
+
+[show_dots]
+other = "Shfaq pikat Braille"
+
+[hide_dots]
+other = "Fshih pikat Braille"
+
+[review_notice_label]
+other = "Statusi i rishikimit të përkthimit"
+
+[review_notice_text]
+other = "Përkthyer me AI — ende e parishikuar nga një njeri"

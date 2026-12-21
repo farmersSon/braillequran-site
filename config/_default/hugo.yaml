@@ -39,6 +39,14 @@ languages:
     params:
       description: "Apprenez à lire le Saint Coran en Braille"
 
+  sq:
+    label: Shqip
+    weight: 5
+    title: "Akademia Ummu Mektum"
+    contentDir: content/sq
+    params:
+      description: "Mësoni të lexoni Kur'anin Fisnik në Braille"
+
 params:
   background_color_class: "bg-dark-blue"
   ananke:

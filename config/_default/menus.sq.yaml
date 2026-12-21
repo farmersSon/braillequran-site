@@ -1,0 +1,16 @@
+main:
+  - name: Ballina
+    pageRef: /
+    weight: 1
+  - name: Shënime leximi Braille arab
+    pageRef: /general_reading_notes
+    weight: 4
+  - name: Pikat Braille
+    pageRef: /braille_dots
+    weight: 8
+  - name: Të gjitha simbolet Braille
+    pageRef: /all_symbols
+    weight: 7
+  - name: Sistemi Kuvajtian
+    pageRef: /kuwaiti_system
+    weight: 6
