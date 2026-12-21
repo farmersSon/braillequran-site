@@ -12,9 +12,8 @@
   </button>
   <ul
     id="lang-menu"
-    class="list pl0 ma0 absolute bg-white br2 shadow-1 z-max"
+    class="lang-menu-list list pl0 ma0 absolute bg-white br2 shadow-1 z-max"
     role="menu"
-    style="display:none; min-width:10rem; right:0; top:100%;"
   >
     {{ range hugo.Sites }}
       {{ $isCurrent := eq $.Site.Language.Lang .Language.Lang }}

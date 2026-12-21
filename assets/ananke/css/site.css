@@ -1,0 +1,66 @@
+html.dark body { background: #1a1a2e; color: #e0e0e0; }
+html.dark .bg-near-white { background-color: #1a1a2e !important; }
+html.dark .bg-dark-blue, html.dark .bg-black { background-color: #0d0d1a !important; }
+html.dark .bg-black-60 { background-color: rgba(0,0,0,.75) !important; }
+html.dark .dark-gray, html.dark .near-black { color: #e0e0e0 !important; }
+html.dark .mid-gray { color: #b0b0b0 !important; }
+html.dark .white-70 { color: rgba(255,255,255,.8) !important; }
+html.dark a:not([class*="white"]) { color: #8ab4f8; }
+html.dark .bg-white { background-color: #2a2a3e !important; }
+html.dark .hover-bg-light-gray:hover { background-color: #3a3a4e !important; }
+
+.resume-lesson[hidden] { display: none; }
+.resume-lesson:hover { border-color: #fff; }
+.resume-lesson:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+.main-menu-toggle { display: none; }
+@media screen and (max-width: 59.999em) {
+  .js .main-menu-toggle { display: inline-flex; }
+  .js .main-menu { display: none; width: 100%; }
+  .js .main-menu.is-open { display: block; }
+  .js .main-menu li { display: block; padding-top: .5rem; padding-bottom: .5rem; }
+}
+
+.toggle-col-btn { display: none; }
+.js .toggle-col-btn:not([hidden]) { display: inline-block; }
+
+/* Markers hidden visually only; role="list" in the Markdown keeps the
+   list announced in Safari/VoiceOver, which drops it without markers. */
+.lesson-list { list-style: none; padding-left: 0; }
+
+/* Rows the source marks (see the note in lesson 6): a soft tint plus a
+   bar, readable in both themes instead of a hard yellow fill. */
+.row-marked td, li.row-marked { background-color: #fff3c4; }
+.row-marked td:first-child { box-shadow: -5px 0 0 #c99400; }
+li.row-marked { box-shadow: inset 4px 0 0 #c99400; padding-left: .6rem; }
+html.dark .row-marked td, html.dark li.row-marked { background-color: #3b3218; }
+html.dark .row-marked td:first-child { box-shadow: -5px 0 0 #e0b440; }
+html.dark li.row-marked { box-shadow: inset 4px 0 0 #e0b440; }
+
+/* Arabic script looks smaller than Latin text at the same size. */
+[lang="ar"] { font-size: 1.6em; }
+
+.review-notice {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  max-width: 100%;
+  margin-bottom: 1rem;
+  padding: .35rem .6rem;
+  border: 1px solid #e0a800;
+  border-radius: .25rem;
+  background: #fff8e1;
+  color: #5c4300;
+  font-size: .875rem;
+  line-height: 1.3;
+}
+html.dark .review-notice {
+  border-color: #b58900;
+  background: #3a2f10;
+  color: #ffe9a8;
+}
+.review-notice-icon { line-height: 1; }
+
+.breadcrumb-list { gap: 0.25rem; }
+.lesson-nav { gap: 1rem; }
+.lang-menu-list { display: none; min-width: 10rem; right: 0; top: 100%; }

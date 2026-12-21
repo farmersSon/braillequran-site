@@ -10,7 +10,7 @@
     {{- end -}}
   {{- end -}}
   {{- if or $prev $next }}
-<nav aria-label="{{ i18n "lesson_nav" }}" class="ph3 ph5-l pv4 center measure-wide f4 lh-copy flex flex-wrap justify-between" style="gap: 1rem;">
+<nav aria-label="{{ i18n "lesson_nav" }}" class="lesson-nav ph3 ph5-l pv4 center measure-wide f4 lh-copy flex flex-wrap justify-between">
   {{- with $prev }}
   <a href="{{ .RelPermalink }}" rel="prev"><span aria-hidden="true">← </span>{{ i18n "prev_lesson" }}{{ with .Title }}: {{ . }}{{ end }}</a>
   {{- end }}
