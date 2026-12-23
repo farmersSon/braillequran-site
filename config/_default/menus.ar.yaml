@@ -1,0 +1,16 @@
+main:
+  - name: الرئيسية
+    pageRef: /
+    weight: 1
+  - name: ملاحظات قراءة برايل العربية
+    pageRef: /general_reading_notes
+    weight: 4
+  - name: نقاط برايل
+    pageRef: /braille_dots
+    weight: 8
+  - name: جميع رموز برايل
+    pageRef: /all_symbols
+    weight: 7
+  - name: النظام الكويتي
+    pageRef: /kuwaiti_system
+    weight: 6

@@ -1,0 +1,62 @@
+[share]
+other = "مشاركة"
+
+[share_twitter]
+other = "مشاركة على X"
+
+[share_facebook]
+other = "مشاركة على فيسبوك"
+
+[share_linkedin]
+other = "مشاركة على لينكدإن"
+
+[share_email]
+other = "مشاركة عبر البريد الإلكتروني"
+
+[email]
+other = "البريد الإلكتروني"
+
+[language_menu]
+other = "اختر اللغة"
+
+[open_menu]
+other = "افتح القائمة"
+
+[close_menu]
+other = "أغلق القائمة"
+
+[activate_dark]
+other = "تفعيل الوضع الداكن"
+
+[deactivate_dark]
+other = "إلغاء الوضع الداكن"
+
+[show_list]
+other = "عرض كقائمة"
+
+[show_table]
+other = "عرض كجدول"
+
+[lesson_nav]
+other = "تنقل الدروس"
+
+[prev_lesson]
+other = "الدرس السابق"
+
+[next_lesson]
+other = "الدرس التالي"
+
+[resume_lesson]
+other = "تابع من حيث توقفت"
+
+[show_dots]
+other = "إظهار نقاط برايل"
+
+[hide_dots]
+other = "إخفاء نقاط برايل"
+
+[review_notice_label]
+other = "حالة مراجعة الترجمة"
+
+[review_notice_text]
+other = "ترجمة بالذكاء الاصطناعي — لم تتم مراجعتها من إنسان بعد"
