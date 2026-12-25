@@ -6,7 +6,7 @@ Supports English, Turkish (Türkçe), German (Deutsch), and French (Français).
 
 ## Prerequisites
 
-- [Hugo Extended](https://gohugo.io/installation/) v0.156.0+
+- [Hugo Extended](https://gohugo.io/installation/) v0.173.1+
 - Git
 
 ## Quick Start
@@ -161,6 +161,11 @@ The following layouts override the Ananke theme:
 | `layouts/partials/lesson-bookmark.html` | Remembers the lesson last opened, in `localStorage` |
 | `layouts/partials/resume-lesson.html` | Header link back to that lesson, right after the language switcher; not shown on lesson pages |
 | `layouts/shortcodes/sections.html` | Lists child sections and pages |
+| `layouts/shortcodes/audio.html`, `layouts/partials/audio-link.html` | Link that plays `static/audio/<n>.mp3` in place (plain link without JavaScript). Usage: `{{</* audio n="2" label="ب" */>}}⠃{{</* /audio */>}}`. `datatable` takes `audio="true"` (and `audiocol`, default 2) to link row N of that column to `N.mp3` |
+
+## Audio
+
+Recordings live in `static/audio/` as `1.mp3`, `2.mp3`, ... (numbered by table row). To cut one long recording into clips, run `scripts/split-audio.sh recording.wav` (needs `ffmpeg`; all settings are environment variables listed at the top of the script). The recordings are covered by [`static/LICENSE-AUDIO.txt`](static/LICENSE-AUDIO.txt), and `layouts/robots.txt` plus the TDM meta tags opt the site out of AI crawling.
 
 ## Adding a New Language
 
