@@ -3,6 +3,9 @@
 {{- $listable := .Get "listable" -}}
 {{- $hidecol := int (.Get "hidecol" | default 0) -}}
 {{- $listcol := int (.Get "listcol" | default 0) -}}
+{{- $audio := .Get "audio" -}}
+{{- $audiocol := int (.Get "audiocol" | default 2) -}}
+{{- $audiodir := .Get "audiodir" | default (replaceRE "/[^/]+$" "" $src) -}}
 {{- $parts := split $src "/" -}}
 {{- $data := index hugo.Data (index $parts 0) -}}
 {{- range $i, $part := $parts -}}
@@ -16,6 +19,7 @@
     {{- $highlights = merge $highlights (dict (printf "%d" .index) .color) -}}
   {{- end -}}
 {{- end -}}
+{{- $audionum := 0 -}}
 {{- if or $listable $hidecol }}<div class="datatable-wrap"{{ if $hidecol }} data-hide-col="{{ $hidecol }}"{{ end }}{{ if $listcol }} data-list-col="{{ $listcol }}"{{ end }}>{{ end }}
 {{- if $hidecol }}
 <button class="toggle-col-btn f6 mb2 mr2 pa2 br2 pointer" aria-label="{{ i18n "show_dots" }}" data-label-show="{{ i18n "show_dots" }}" data-label-hide="{{ i18n "hide_dots" }}">{{ i18n "show_dots" }}</button>
@@ -36,8 +40,9 @@
 {{- $color := index $highlights (printf "%d" $i) }}
 {{- /* Any highlight marks the row; the colour in the data is not used, so the mark stays readable in dark mode. */}}
 <tr{{ with $color }} class="row-marked"{{ end }}>
-{{- range $j, $cell := $row }}
-<td>{{ with $cell }}{{ if findRE `[\x{0600}-\x{06FF}]` (string .) 1 }}{{ partial "arabic.html" . }}{{ else }}{{ . }}{{ end }}{{ end }}</td>
+{{- range $j, $h := $headers }}
+{{- $cell := index $row $j }}
+<td>{{ if and $audio (eq (add $j 1) $audiocol) $cell }}{{ $audionum = add $audionum 1 }}{{ partial "audio-link.html" (dict "dir" $audiodir "n" $audionum "text" $cell) }}{{ else }}{{ with $cell }}{{ if findRE `[\x{0600}-\x{06FF}]` (string .) 1 }}{{ partial "arabic.html" . }}{{ else }}{{ . }}{{ end }}{{ end }}{{ end }}</td>
 {{- end }}
 </tr>
 {{- end }}

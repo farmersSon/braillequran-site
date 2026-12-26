@@ -2,6 +2,7 @@
   <div class="flex justify-between items-center">
     <span class="f5 white-70">
       &copy; {{ now.Format "2006" }} umektumacademy.com
+      | <a class="link white-70 underline" href="{{ "LICENSE-AUDIO.txt" | absURL }}">Audio license</a>
       {{ with .Site.Home.GitInfo }}| <span class="f7">{{ substr .Hash 0 7 }}</span>{{ end }}
     </span>
     <div>{{ partial "social/follow.html" . }}</div>

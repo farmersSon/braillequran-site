@@ -1,0 +1,7 @@
+{{- /*
+  Link to a recording in static/audio/<dir>/. Input: dict "dir" (folder mirroring
+  content/), "n" (file number), "text" (Braille cell). Without JavaScript the
+  link opens the file; with it, assets/js/site.js plays the file in place.
+*/ -}}
+{{- $dir := .dir | default "tr_ism/02-lect1" -}}
+<a class="audio-link" href="{{ printf "audio/%s/%v.mp3" $dir .n | relURL }}">{{ .text }} <span class="audio-play">▶️</span></a>

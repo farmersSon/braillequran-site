@@ -13,6 +13,8 @@
     {{ else }}
       <meta name="robots" content="noindex, nofollow">
     {{ end }}
+    <meta name="tdm-reservation" content="1">
+    <meta name="tdm-policy" content="{{ "LICENSE-AUDIO.txt" | absURL }}">
     {{ partials.Include "site-style.html" . }}
     {{ partials.Include "site-scripts.html" . }}
     {{ block "favicon" . }}{{ partials.IncludeCached "site-favicon.html" . }}{{ end }}

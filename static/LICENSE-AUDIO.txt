@@ -1,0 +1,28 @@
+Audio License - umektumacademy.com
+
+Copyright (c) umektumacademy.com. All rights reserved, except as granted below.
+
+PERMITTED
+You may:
+  1. Play the audio on https://umektumacademy.com.
+  2. Use it for personal learning.
+  3. Use it for teaching, including classroom and other non-commercial
+     educational settings, by playing it from this website or by sharing
+     the link to the page.
+
+NOT PERMITTED without prior written permission
+You may not:
+  1. Copy, redistribute, republish, or host the audio files elsewhere,
+     in original or converted form.
+  2. Sell, license, or otherwise use the audio commercially.
+  3. Use the audio, or any part or derivative of it (including cloned or
+     synthesized voices), to train, fine-tune, evaluate, benchmark, or
+     otherwise develop machine-learning or artificial-intelligence
+     models, or include it in datasets for those purposes. This is an
+     express reservation of text and data mining rights, including under
+     Article 4 of Directive (EU) 2019/790.
+  4. Modify the audio or present it as your own work.
+
+Other uses: contact the site owner via umektumacademy.com.
+
+THE AUDIO IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

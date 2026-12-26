@@ -1,0 +1,2 @@
+{{- /* Plays static/audio/<dir>/<n>.mp3 on click. Usage: {{< audio n="2" >}}⠃{{< /audio >}} */ -}}
+{{- partial "audio-link.html" (dict "dir" (.Get "dir") "n" (.Get "n") "text" .Inner) -}}

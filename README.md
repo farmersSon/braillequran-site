@@ -161,11 +161,11 @@ The following layouts override the Ananke theme:
 | `layouts/partials/lesson-bookmark.html` | Remembers the lesson last opened, in `localStorage` |
 | `layouts/partials/resume-lesson.html` | Header link back to that lesson, right after the language switcher; not shown on lesson pages |
 | `layouts/shortcodes/sections.html` | Lists child sections and pages |
-| `layouts/shortcodes/audio.html`, `layouts/partials/audio-link.html` | Link that plays `static/audio/<n>.mp3` in place (plain link without JavaScript). Usage: `{{</* audio n="2" label="ب" */>}}⠃{{</* /audio */>}}`. `datatable` takes `audio="true"` (and `audiocol`, default 2) to link row N of that column to `N.mp3` |
+| `layouts/shortcodes/audio.html`, `layouts/partials/audio-link.html` | Link that plays `static/audio/<dir>/<n>.mp3` in place (plain link without JavaScript), showing the Braille cell plus a ▶️ play icon. Usage: `{{</* audio n="2" */>}}⠃{{</* /audio */>}}` (optional `dir`, default `tr_ism/02-lect1`). `datatable` takes `audio="true"` (and `audiocol`, default 2) to turn that column's cells into play links, deriving `<dir>` from `src`; only as many columns as `headers` are rendered |
 
 ## Audio
 
-Recordings live in `static/audio/` as `1.mp3`, `2.mp3`, ... (numbered by table row). To cut one long recording into clips, run `scripts/split-audio.sh recording.wav` (needs `ffmpeg`; all settings are environment variables listed at the top of the script). The recordings are covered by [`static/LICENSE-AUDIO.txt`](static/LICENSE-AUDIO.txt), and `layouts/robots.txt` plus the TDM meta tags opt the site out of AI crawling.
+Recordings live in `static/audio/` mirroring the folder structure of `content/` without the language prefix, e.g. `static/audio/tr_ism/02-lect1/1.mp3`, `2.mp3`, ... Empty separator rows do not consume a clip, so `1.mp3` is Alif, `2.mp3` is Baa, and so on through `29.mp3` for Lam-Alif. To cut one long recording into clips, run `scripts/split-audio.sh recording.wav` (needs `ffmpeg`; all settings are environment variables listed at the top of the script). The recordings are covered by [`static/LICENSE-AUDIO.txt`](static/LICENSE-AUDIO.txt), and `layouts/robots.txt` plus the TDM meta tags opt the site out of AI crawling.
 
 ## Adding a New Language
 

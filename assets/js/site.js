@@ -200,7 +200,9 @@
             var last = lc ? cells[lc - 1] : cells[cells.length - 1];
             if (last && last.textContent.trim()) {
               var li = document.createElement('li');
-              li.textContent = last.textContent;
+              var audioLink = last.querySelector('a.audio-link');
+              if (audioLink) li.appendChild(audioLink.cloneNode(true));
+              else li.textContent = last.textContent;
               if (tr.classList.contains('row-marked')) li.className = 'row-marked';
               ul.appendChild(li);
             }
@@ -215,7 +217,21 @@
     });
   }
 
+  function initAudioLinks() {
+    // Delegated, because the column toggle rebuilds the table from a clone.
+    var current = null;
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest && e.target.closest('a.audio-link');
+      if (!link || e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      if (current) { current.pause(); current.currentTime = 0; }
+      current = new Audio(link.href);
+      current.play().catch(function () {});
+    });
+  }
+
   onReady(function () {
+    initAudioLinks();
     initDarkToggle();
     initMainMenu();
     initLangMenu();

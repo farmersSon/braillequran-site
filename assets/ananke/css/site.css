@@ -64,3 +64,13 @@ html.dark .review-notice {
 .breadcrumb-list { gap: 0.25rem; }
 .lesson-nav { gap: 1rem; }
 .lang-menu-list { display: none; min-width: 10rem; right: 0; top: 100%; }
+
+/* Text for screen readers only. */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Audio links in tables and lists: large, visible focus. */
+a.audio-link { text-decoration: none; display: inline-block; padding: 0 .25em; white-space: nowrap; }
+.audio-play { margin-left: .2em; }
+a.audio-link:hover { text-decoration: underline; }
+a.audio-link:focus-visible { outline: 3px solid #357edd; outline-offset: 2px; }
+html.dark a.audio-link:focus-visible { outline-color: #8ab4f8; }

@@ -7,4 +7,4 @@ summary: "Arap Braille alfabesi: harfler ve nokta numaraları tablosu."
 ---
 
 
-{{< datatable listable="true" hidecol="3" listcol="2" src="tr_ism/02-lect1/alphabet" headers="Arapça|Braille şekli|Braille noktalar" >}}
+{{< datatable listable="true" listcol="2" audio="true" audiocol="2" src="tr_ism/02-lect1/alphabet" headers="Arapça|Braille şekli" >}}
