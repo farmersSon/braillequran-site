@@ -1,6 +1,8 @@
 ---
 reviewed: false
 title: "Home"
+h1: "Learn to Read the Holy Qur'an in Braille"
+description: "Learn to read the Holy Qur'an in Braille with Ummu Mektum Academy: lessons, Braille alphabet, reading rules and Elif-Juz guidance in six languages."
 ---
 
 {{< ar >}}رَبِّ يَسِّرْ وَلَا تُعَسِّرْ، رَبِّ تَمِّمْ بِالْخَيْرِ{{< /ar >}}\

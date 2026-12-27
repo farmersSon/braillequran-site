@@ -1,5 +1,5 @@
 ---
-reviewed: false
+reviewed: true
 title: "Contribute"
 summary: "How to help improve the site, its translations, and the Braille Quran learning materials."
 ---

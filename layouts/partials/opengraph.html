@@ -1,0 +1,17 @@
+{{- $desc := .Description -}}
+{{- if not $desc }}{{ $desc = cond .IsPage .Summary .Site.Params.description }}{{ end -}}
+{{- $title := .Title -}}
+{{- if .IsHome }}{{ $title = printf "%s – %s" .Site.Title .Site.Params.description }}{{ end -}}
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:site_name" content="{{ .Site.Title }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:locale" content="{{ .Site.Params.ogLocale | default "en_US" }}">
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:image" content="{{ "og-image.png" | absURL }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ .Site.Title }}">
+{{- if and .IsPage (not .Lastmod.IsZero) }}
+<meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}">
+{{- end }}

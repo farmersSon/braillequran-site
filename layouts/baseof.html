@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>{{ block "title" . }}{{ with .Params.Title }}{{ . }} | {{ end }}{{ .Site.Title }}{{ end }}</title>
-    <meta name="viewport" content="width=device-width,minimum-scale=1">
-    <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Params.summary }}{{ . }}{{ else }}{{ if .IsPage }}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}{{ end }}">
+    <title>{{ block "title" . }}{{ if .IsHome }}{{ .Site.Title }} – {{ .Site.Params.description }}{{ else }}{{ with .Params.Title }}{{ . }} | {{ end }}{{ .Site.Title }}{{ end }}{{ end }}</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ if .IsPage }}{{ .Summary }}{{ else }}{{ .Site.Params.description }}{{ end }}{{ end }}">
     {{ $production := hugo.IsProduction }}
     {{ $public := not .Params.private }}
     {{ if and $production $public }}
@@ -29,9 +29,29 @@
     {{ range .AllTranslations }}
       <link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
     {{ end }}
+    <link rel="alternate" hreflang="x-default" href="{{ "/" | absURL }}">
     {{ partial "opengraph.html" . -}}
     {{ partial "schema.html" . -}}
     {{ partial "twitter_cards.html" . -}}
+    {{ $graph := slice
+      (dict "@type" "WebSite"
+        "name" .Site.Title
+        "url" .Site.Home.Permalink
+        "inLanguage" .Site.Language.Locale
+        "description" .Site.Params.description)
+      (dict "@type" "Organization"
+        "name" .Site.Title
+        "url" .Site.Home.Permalink)
+    }}
+    {{ if not .IsHome }}
+      {{ $items := slice }}
+      {{ range $i, $a := .Ancestors.Reverse }}
+        {{ $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "name" $a.Title "item" $a.Permalink) }}
+      {{ end }}
+      {{ $items = $items | append (dict "@type" "ListItem" "position" (add (len .Ancestors) 1) "name" .Title "item" .Permalink) }}
+      {{ $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $items) }}
+    {{ end }}
+    <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>
     {{ if hugo.IsProduction }}{{ partial "google_analytics.html" . }}{{ end }}
     {{ block "head" . }}{{ partials.Include "head-additions.html" . }}{{ end }}
     <script>
@@ -56,9 +76,15 @@
       {{ partial "breadcrumb.html" . }}
     </div>
     {{ block "page-heading" . }}
-      {{ if or (not .IsHome) .Params.description }}
+      {{ if .IsHome }}
+        {{ with .Params.h1 }}
+          <div class="tc-l ph3 ph4-ns pt2 pb3">
+            <h1 class="f2 f-subheadline-l fw2 near-black mb0 lh-title">{{ . }}</h1>
+          </div>
+        {{ end }}
+      {{ else if or (not .IsPage) .Params.description }}
         <div class="tc-l ph3 ph4-ns pt2 pb3">
-          {{ if not .IsHome }}
+          {{ if not .IsPage }}
             <h1 class="f2 f-subheadline-l fw2 near-black mb0 lh-title">{{ .Title | compare.Default .Site.Title }}</h1>
           {{ end }}
           {{ with .Params.description }}

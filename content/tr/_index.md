@@ -1,6 +1,8 @@
 ---
 reviewed: true
 title: "Ana Sayfa"
+h1: "Kur'an-ı Kerim'i Braille Alfabesiyle Okumayı Öğrenin"
+description: "Ümmü Mektum Akademi ile Kur'an-ı Kerim'i Braille alfabesiyle okumayı öğrenin: dersler, Braille alfabesi, okuma kuralları ve Elif-Cüz rehberi."
 ---
 
 {{< ar >}}رَبِّ يَسِّرْ وَلَا تُعَسِّرْ، رَبِّ تَمِّمْ بِالْخَيْرِ{{< /ar >}}\

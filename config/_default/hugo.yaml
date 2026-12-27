@@ -5,6 +5,8 @@ enableGitInfo: true
 
 defaultContentLanguage: en
 defaultContentLanguageInSubdir: true
+disableKinds:
+  - taxonomy
 
 enableRobotsTXT: true
 disableHugoGeneratorInject: true
@@ -17,6 +19,7 @@ languages:
     contentDir: content/en
     params:
       description: "Learn to read the Holy Qur'an in Braille"
+      ogLocale: "en_US"
   tr:
     label: Türkçe
     weight: 2
@@ -24,6 +27,7 @@ languages:
     contentDir: content/tr
     params:
       description: "Kur'an-ı Kerim'i Braille alfabesiyle okumayı öğrenin"
+      ogLocale: "tr_TR"
   de:
     label: Deutsch
     weight: 3
@@ -31,6 +35,7 @@ languages:
     contentDir: content/de
     params:
       description: "Den Heiligen Koran in Braille lesen lernen"
+      ogLocale: "de_DE"
   fr:
     label: Français
     weight: 4
@@ -38,6 +43,7 @@ languages:
     contentDir: content/fr
     params:
       description: "Apprenez à lire le Saint Coran en Braille"
+      ogLocale: "fr_FR"
 
   sq:
     label: Shqip
@@ -46,6 +52,7 @@ languages:
     contentDir: content/sq
     params:
       description: "Mësoni të lexoni Kur'anin Fisnik në Braille"
+      ogLocale: "sq_AL"
 
   ar:
     label: العربية
@@ -55,6 +62,7 @@ languages:
     direction: rtl
     params:
       description: "تعلّم قراءة القرآن الكريم بطريقة برايل"
+      ogLocale: "ar_SA"
 
 params:
   background_color_class: "bg-dark-blue"

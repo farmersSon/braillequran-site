@@ -1,6 +1,8 @@
 ---
 reviewed: false
 title: "Ballina"
+h1: "Mësoni të lexoni Kur'anin Fisnik në Braille"
+description: "Mësoni të lexoni Kur'anin Fisnik në Braille me Akademinë Ummu Mektum: mësime, alfabeti Braille, rregulla leximi dhe udhëzues Elif-Juz."
 ---
 
 {{< ar >}}رَبِّ يَسِّرْ وَلَا تُعَسِّرْ، رَبِّ تَمِّمْ بِالْخَيْرِ{{< /ar >}}\

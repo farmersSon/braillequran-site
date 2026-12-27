@@ -1,6 +1,8 @@
 ---
 reviewed: false
 title: "Accueil"
+h1: "Apprendre à lire le Saint Coran en Braille"
+description: "Apprenez à lire le Saint Coran en Braille avec l'Académie Ummu Mektum : leçons, alphabet Braille, règles de lecture et guide Elif-Juz."
 ---
 
 {{< ar >}}رَبِّ يَسِّرْ وَلَا تُعَسِّرْ، رَبِّ تَمِّمْ بِالْخَيْرِ{{< /ar >}}\

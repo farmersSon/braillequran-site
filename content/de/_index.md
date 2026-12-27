@@ -1,6 +1,8 @@
 ---
 reviewed: true
 title: "Startseite"
+h1: "Den Heiligen Koran in Braille lesen lernen"
+description: "Lernen Sie mit der Ummu Mektum Akademie, den Heiligen Koran in Braille zu lesen: Lektionen, Braille-Alphabet, Leseregeln und Elif-Juz-Hinweise."
 ---
 
 {{< ar >}}رَبِّ يَسِّرْ وَلَا تُعَسِّرْ، رَبِّ تَمِّمْ بِالْخَيْرِ{{< /ar >}}\

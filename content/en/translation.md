@@ -1,5 +1,5 @@
 ---
-reviewed: false
+reviewed: true
 title: "Translator's Guide"
 summary: "How to translate the website into a new language or update existing translations."
 ---

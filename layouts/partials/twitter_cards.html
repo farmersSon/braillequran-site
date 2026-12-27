@@ -1,0 +1,8 @@
+{{- $desc := .Description -}}
+{{- if not $desc }}{{ $desc = cond .IsPage .Summary .Site.Params.description }}{{ end -}}
+{{- $title := .Title -}}
+{{- if .IsHome }}{{ $title = printf "%s – %s" .Site.Title .Site.Params.description }}{{ end -}}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $desc }}">
+<meta name="twitter:image" content="{{ "og-image.png" | absURL }}">
