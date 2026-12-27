@@ -17,6 +17,7 @@ vardır:
 *  Yehemzeelif: [ئ] ⠽ (noktalar 1 3 4 5 6) ve
 
 *  Hemze: [ء] ⠄ (3. nokta)
+{.lesson-list role="list"}
 
 
 ile belirtilir. Hepsi de harekelerine göre 'e ', 'i ', 'u ' şeklinde

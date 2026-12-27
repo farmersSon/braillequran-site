@@ -24,3 +24,4 @@ When reading the Quran, scholars have determined where and for how long one shou
 - [ع] Ruku sign. Each section of approximately 8-10 verses in the Quran that covers a specific topic is called an Ashir. Those who pray with a complete Quran reading customarily read one Ashir in each rakat.
 
 - [=] In Braille this is the verse-end sign.
+{.lesson-list role="list"}

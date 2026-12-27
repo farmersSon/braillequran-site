@@ -15,6 +15,7 @@ Lorsque la lettre Alif de l'alphabet arabe est vocalisée, elle est appelée Ham
 *  Ya-Hamza : [ئ] ⠽ (points 1 3 4 5 6) et
 
 *  Hamza : [ء] ⠄ (point 3)
+{.lesson-list role="list"}
 
 
 sont représentées ainsi. Toutes se prononcent 'e', 'i' ou 'u' selon leur vocalisation.

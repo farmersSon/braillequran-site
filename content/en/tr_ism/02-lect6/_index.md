@@ -15,6 +15,7 @@ When the letter Alif in the Arabic alphabet is vowelized, it is called Hamza. Ac
 *  Ya-Hamza: [ئ] ⠽ (dots 1 3 4 5 6) and
 
 *  Hamza: [ء] ⠄ (dot 3)
+{.lesson-list role="list"}
 
 
 are represented as such. All are pronounced as 'e', 'i', or 'u' according to their vowels.

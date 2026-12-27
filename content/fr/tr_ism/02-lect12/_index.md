@@ -24,3 +24,4 @@ Lors de la lecture du Coran, les savants ont déterminé où et combien de temps
 - [ع] Signe de Ruku. Chaque section d'environ 8-10 versets du Coran traitant d'un sujet spécifique s'appelle un Ashir. Ceux qui prient avec une lecture complète du Coran ont l'habitude de lire un Ashir à chaque rakat.
 
 - [=] En Braille, c'est le signe de fin de verset.
+{.lesson-list role="list"}

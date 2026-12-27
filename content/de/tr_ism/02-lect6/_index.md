@@ -15,6 +15,7 @@ Wenn der Buchstabe Alif im arabischen Alphabet vokalisiert wird, wird er als Ham
 *  Ya-Hamza: [ئ] ⠽ (Punkte 1 3 4 5 6) und
 
 *  Hamza: [ء] ⠄ (Punkt 3)
+{.lesson-list role="list"}
 
 
 werden so dargestellt. Alle werden je nach Vokalisierung als 'e', 'i' oder 'u' ausgesprochen.

@@ -32,3 +32,4 @@ të përcaktuara nga Imami Sexhavendi dhe të shkruara si shkronja të vogla në
   një temë të caktuar quhet ashër. Ata që falin namazin e hatmit e kanë zakon të lexojnë një ashër në çdo rekat.
 
 - [=] Në shkrimin Braille është shenja e përfundimit të ajetit.
+{.lesson-list role="list"}

@@ -16,6 +16,7 @@ Sipas pamjes së tyre brenda fjalës, ka katër lloje hemzesh:
 *  Yehemzeelif: [ئ] ⠽ (pikat 1 3 4 5 6) dhe
 
 *  Hemze: [ء] ⠄ (pika 3)
+{.lesson-list role="list"}
 
 
 tregohen kështu. Të gjitha lexohen sipas harekes së tyre si 'e', 'i', 'u'.

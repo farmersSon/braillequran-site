@@ -36,3 +36,4 @@ işaretler bulunmaktadır.
   kılanlar her rekat'ta bir aşir okumayı adet edinmişlerdir.
 
 - [=] Kabartma yazıda ayet bitti işaretidir.
+{.lesson-list role="list"}

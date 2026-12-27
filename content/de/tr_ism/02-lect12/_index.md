@@ -24,3 +24,4 @@ Beim Koranlesen wurde von Gelehrten festgelegt, wo und wie lange pausiert werden
 - [ع] Ruku-Zeichen. Jeder Abschnitt von ca. 8-10 Versen im Koran, der ein bestimmtes Thema behandelt, wird Aschir genannt. Wer das Gebet mit einer vollständigen Koranlesung verrichtet, pflegt in jedem Rakat einen Aschir zu lesen.
 
 - [=] In Brailleschrift ist dies das Zeichen für Versende.
+{.lesson-list role="list"}
