@@ -2,7 +2,7 @@
 
 A multilingual Hugo static site for [umektumacademy.com](https://umektumacademy.com).
 
-Supports English, Turkish (Türkçe), German (Deutsch), and French (Français).
+Supports English, Turkish (Türkçe), German (Deutsch), French (Français), Albanian (Shqip), and Arabic (العربية).
 
 ## Prerequisites
 
@@ -39,6 +39,8 @@ content/
   tr/                      # Turkish content
   de/                      # German content
   fr/                      # French content
+  sq/                      # Albanian content
+  ar/                      # Arabic content
 
 layouts/
   baseof.html              # Base template (breadcrumbs, dark mode, table/list toggle)
@@ -55,7 +57,7 @@ layouts/
 
 i18n/
   en.toml, tr.toml,       # UI string translations
-  de.toml, fr.toml
+  de.toml, fr.toml, sq.toml, ar.toml
 
 themes/ananke/             # Ananke theme (git submodule)
 ```
@@ -167,9 +169,15 @@ The following layouts override the Ananke theme:
 
 Recordings live in `static/audio/` mirroring the folder structure of `content/` without the language prefix, e.g. `static/audio/tr_ism/02-lect1/1.mp3`, `2.mp3`, ... Empty separator rows do not consume a clip, so `1.mp3` is Alif, `2.mp3` is Baa, and so on through `29.mp3` for Lam-Alif. To cut one long recording into clips, run `scripts/split-audio.sh recording.wav` (needs `ffmpeg`; all settings are environment variables listed at the top of the script). The recordings are covered by the Audio License in [`static/LEGAL.txt`](static/LEGAL.txt) (also [`static/LICENSE-AUDIO.txt`](static/LICENSE-AUDIO.txt)); `layouts/robots.txt` and `static/.well-known/tdmrep.json` restrict AI crawling and text/data mining to `/audio/` only.
 
+## Contributing
+
+See the [Contribute article](content/en/contribute.md) (published at `/en/contribute/`, with translations for all six languages in `content/<lang>/contribute.md`) for how to report bugs, suggest improvements, help with translations, or propose new material such as an Elif-Juz via [GitHub issues](https://github.com/farmersSon/braillequran-site/issues).
+
+The [Translator's Guide](content/en/translation.md) is also published on the site for every language: [English](/en/translation/), [Türkçe](/tr/translation/), [Deutsch](/de/translation/), [Français](/fr/translation/), [Shqip](/sq/translation/), [العربية](/ar/translation/). The source guide for maintainers is [translation.md](translation.md) in the repository root.
+
 ## Adding a New Language
 
-See [translation.md](translation.md) for the full translator's guide.
+See [translation.md](translation.md) (and its site version [content/en/translation.md](content/en/translation.md)) for the full translator's guide.
 
 Short version for developers:
 

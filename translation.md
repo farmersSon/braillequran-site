@@ -12,6 +12,8 @@ content/
   tr/          ← Turkish
   de/          ← German
   fr/          ← French
+  sq/          ← Albanian (Shqip)
+  ar/          ← Arabic (العربية)
 ```
 
 The folder structure inside each language directory must be identical. Hugo matches pages across languages by their file path. For example, these are all translations of the same page:
@@ -178,8 +180,9 @@ For each language, ensure:
 
 - [ ] `config/_default/hugo.yaml` — language block added (`label`, `weight`, `title`, `contentDir`, `params.description`, `languageDirection` if needed)
 - [ ] `config/_default/menus.<lang>.yaml` — menu labels translated, `pageRef` values unchanged
-- [ ] `i18n/<lang>.toml` — all UI strings from `i18n/en.toml` translated
+- [ ] `i18n/<lang>.toml` — all UI strings from `i18n/en.toml` translated (including `contribute`)
 - [ ] `content/<lang>/_index.md` — home page translated
+- [ ] `content/<lang>/contribute.md` and `content/<lang>/translation.md` — translated
 - [ ] Every section `_index.md` and leaf page translated (mirror `content/en/` structure)
 - [ ] `content/<lang>/tr_ism/` pages translated from Turkish source (`content/tr/tr_ism/`), not from another translation
 - [ ] `reviewed: true` set only after a human review; keep `false` for AI/unreviewed translations
@@ -214,7 +217,7 @@ The root page (`/`) is generated from `layouts/alias.html`. For the home/root pa
 - Falls back to the site's default language.
 - Stores the selected language in `localStorage` and redirects to `/<lang>/`.
 
-When adding a language, make sure the language code in Hugo config matches the folder/code users should land on (e.g. `tr`, `en`, `de`, `fr`). If you introduce regional variants or aliases, update `layouts/alias.html` accordingly.
+When adding a language, make sure the language code in Hugo config matches the folder/code users should land on (e.g. `tr`, `en`, `de`, `fr`, `sq`, `ar`). If you introduce regional variants or aliases, update `layouts/alias.html` accordingly.
 
 ## Tips
 

@@ -3,6 +3,7 @@
     <span class="f5 white-70">
       &copy; {{ now.Format "2006" }} umektumacademy.com
       | <a class="link white-70 underline" href="{{ "LEGAL.txt" | absURL }}">{{ i18n "legal" }}</a>
+      {{ with .Site.GetPage "/contribute" }}| <a class="link white-70 underline" href="{{ .RelPermalink }}">{{ i18n "contribute" }}</a>{{ end }}
       {{ with .Site.Home.GitInfo }}| <span class="f7">{{ substr .Hash 0 7 }}</span>{{ end }}
     </span>
     <div>{{ partial "social/follow.html" . }}</div>
