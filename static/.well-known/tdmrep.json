@@ -1,6 +1,6 @@
 [
   {
-    "location": "/",
+    "location": "/audio/",
     "tdm-reservation": 1,
     "tdm-policy": "https://umektumacademy.com/LICENSE-AUDIO.txt"
   }

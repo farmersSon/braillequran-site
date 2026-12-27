@@ -60,3 +60,6 @@ other = "Statut de la vérification de la traduction"
 
 [review_notice_text]
 other = "Traduit par IA — pas encore vérifié par une personne"
+
+[legal]
+other = "Mentions légales"

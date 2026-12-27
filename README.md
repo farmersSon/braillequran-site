@@ -165,7 +165,7 @@ The following layouts override the Ananke theme:
 
 ## Audio
 
-Recordings live in `static/audio/` mirroring the folder structure of `content/` without the language prefix, e.g. `static/audio/tr_ism/02-lect1/1.mp3`, `2.mp3`, ... Empty separator rows do not consume a clip, so `1.mp3` is Alif, `2.mp3` is Baa, and so on through `29.mp3` for Lam-Alif. To cut one long recording into clips, run `scripts/split-audio.sh recording.wav` (needs `ffmpeg`; all settings are environment variables listed at the top of the script). The recordings are covered by [`static/LICENSE-AUDIO.txt`](static/LICENSE-AUDIO.txt), and `layouts/robots.txt` plus the TDM meta tags opt the site out of AI crawling.
+Recordings live in `static/audio/` mirroring the folder structure of `content/` without the language prefix, e.g. `static/audio/tr_ism/02-lect1/1.mp3`, `2.mp3`, ... Empty separator rows do not consume a clip, so `1.mp3` is Alif, `2.mp3` is Baa, and so on through `29.mp3` for Lam-Alif. To cut one long recording into clips, run `scripts/split-audio.sh recording.wav` (needs `ffmpeg`; all settings are environment variables listed at the top of the script). The recordings are covered by the Audio License in [`static/LEGAL.txt`](static/LEGAL.txt) (also [`static/LICENSE-AUDIO.txt`](static/LICENSE-AUDIO.txt)); `layouts/robots.txt` and `static/.well-known/tdmrep.json` restrict AI crawling and text/data mining to `/audio/` only.
 
 ## Adding a New Language
 
@@ -189,3 +189,5 @@ Output goes to `public/`. Deploy the contents of that directory to your web serv
 ## License
 
 © umektumacademy.com
+
+Site content (excluding audio) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), which permits distribution, modification with attribution, share-alike, and AI/ML learning. Audio recordings have a separate, stricter license. See [`static/LEGAL.txt`](static/LEGAL.txt) for the full agreement.

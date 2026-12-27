@@ -1,0 +1,74 @@
+Legal Notice and License Agreement - umektumacademy.com
+
+Copyright (c) umektumacademy.com.
+
+This agreement covers everything published on https://umektumacademy.com.
+Audio recordings are excluded from the Content License and are governed by the
+Audio License below (also available at
+https://umektumacademy.com/LICENSE-AUDIO.txt).
+
+===============================================================================
+CONTENT LICENSE (ALL CONTENT EXCEPT AUDIO)
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+===============================================================================
+
+You are free to:
+  1. Share — copy, distribute, and transmit the content for any purpose,
+     including commercial purposes.
+  2. Adapt — modify, remix, transform, and build upon the content for any
+     purpose, including commercial purposes.
+
+Under the following terms:
+  1. Attribution — you must give appropriate credit to umektumacademy.com as
+     the source, provide a link to the license, and indicate if changes were
+     made. You may do so in any reasonable manner, but not in any way that
+     suggests the licensor endorses you or your use.
+  2. ShareAlike — if you remix, transform, or build upon the content, you must
+     distribute your contributions under the same CC BY-SA 4.0 license; the
+     content and any adapted versions must stay open under this license.
+  3. No additional restrictions — you may not apply legal terms or
+     technological measures that legally restrict others from doing anything
+     the license permits.
+
+AI AND MACHINE LEARNING
+For the content (excluding the audio recordings), text and data mining and the
+use of the content to train, fine-tune, evaluate, or otherwise develop
+artificial-intelligence or machine-learning models are permitted. When
+reproducing or distributing material derived from the content, credit the
+source (umektumacademy.com) as required by the attribution term above.
+
+The full legal code of CC BY-SA 4.0 is available at:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+THE CONTENT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+===============================================================================
+AUDIO LICENSE (EXCLUDED FROM THE CONTENT LICENSE)
+===============================================================================
+
+Copyright (c) umektumacademy.com. All rights reserved, except as granted below.
+
+PERMITTED
+You may:
+  1. Play the audio on https://umektumacademy.com.
+  2. Use it for personal learning.
+  3. Use it for teaching, including classroom and other non-commercial
+     educational settings, by playing it from this website or by sharing
+     the link to the page.
+
+NOT PERMITTED without prior written permission
+You may not:
+  1. Copy, redistribute, republish, or host the audio files elsewhere,
+     in original or converted form.
+  2. Sell, license, or otherwise use the audio commercially.
+  3. Use the audio, or any part or derivative of it (including cloned or
+     synthesized voices), to train, fine-tune, evaluate, benchmark, or
+     otherwise develop machine-learning or artificial-intelligence
+     models, or include it in datasets for those purposes. This is an
+     express reservation of text and data mining rights, including under
+     Article 4 of Directive (EU) 2019/790.
+  4. Modify the audio or present it as your own work.
+
+Other uses: contact the site owner via umektumacademy.com.
+
+THE AUDIO IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
