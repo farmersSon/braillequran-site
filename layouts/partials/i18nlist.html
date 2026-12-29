@@ -15,7 +15,7 @@
     class="lang-menu-list list pl0 ma0 absolute bg-white br2 shadow-1 z-max"
     role="menu"
   >
-    {{ range hugo.Sites }}
+    {{ range sort hugo.Sites "Language.Label" }}
       {{ $isCurrent := eq $.Site.Language.Lang .Language.Lang }}
       <li role="none">
         <a
