@@ -1,0 +1,68 @@
+[share]
+other = "Bagikan"
+
+[share_twitter]
+other = "Bagikan di X"
+
+[share_facebook]
+other = "Bagikan di Facebook"
+
+[share_linkedin]
+other = "Bagikan di LinkedIn"
+
+[share_email]
+other = "Bagikan via Email"
+
+[email]
+other = "Email"
+
+[language_menu]
+other = "Pilih bahasa"
+
+[open_menu]
+other = "Buka menu"
+
+[close_menu]
+other = "Tutup menu"
+
+[activate_dark]
+other = "Aktifkan mode gelap"
+
+[deactivate_dark]
+other = "Nonaktifkan mode gelap"
+
+[show_list]
+other = "Tampilkan sebagai daftar"
+
+[show_table]
+other = "Tampilkan sebagai tabel"
+
+[lesson_nav]
+other = "Navigasi pelajaran"
+
+[prev_lesson]
+other = "Pelajaran sebelumnya"
+
+[next_lesson]
+other = "Pelajaran berikutnya"
+
+[resume_lesson]
+other = "Lanjutkan dari terakhir kali"
+
+[show_dots]
+other = "Tampilkan titik Braille"
+
+[hide_dots]
+other = "Sembunyikan titik Braille"
+
+[review_notice_label]
+other = "Status tinjauan terjemahan"
+
+[review_notice_text]
+other = "Diterjemahkan oleh AI — belum ditinjau oleh manusia"
+
+[legal]
+other = "Informasi hukum"
+
+[contribute]
+other = "Berkontribusi"

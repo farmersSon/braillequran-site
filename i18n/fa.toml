@@ -1,0 +1,68 @@
+[share]
+other = "اشتراک‌گذاری"
+
+[share_twitter]
+other = "اشتراک‌گذاری در X"
+
+[share_facebook]
+other = "اشتراک‌گذاری در فیس‌بوک"
+
+[share_linkedin]
+other = "اشتراک‌گذاری در لینکدین"
+
+[share_email]
+other = "اشتراک‌گذاری از طریق ایمیل"
+
+[email]
+other = "ایمیل"
+
+[language_menu]
+other = "انتخاب زبان"
+
+[open_menu]
+other = "باز کردن فهرست"
+
+[close_menu]
+other = "بستن فهرست"
+
+[activate_dark]
+other = "فعال‌کردن حالت تاریک"
+
+[deactivate_dark]
+other = "غیرفعال‌کردن حالت تاریک"
+
+[show_list]
+other = "نمایش به‌صورت فهرست"
+
+[show_table]
+other = "نمایش به‌صورت جدول"
+
+[lesson_nav]
+other = "ناوبری درس‌ها"
+
+[prev_lesson]
+other = "درس پیشین"
+
+[next_lesson]
+other = "درس بعدی"
+
+[resume_lesson]
+other = "ادامه از جایی که متوقف شدید"
+
+[show_dots]
+other = "نمایش نقطه‌های بریل"
+
+[hide_dots]
+other = "پنهان‌کردن نقطه‌های بریل"
+
+[review_notice_label]
+other = "وضعیت بازبینی ترجمه"
+
+[review_notice_text]
+other = "ترجمه‌شده با هوش مصنوعی — هنوز توسط انسان بازبینی نشده است"
+
+[legal]
+other = "اطلاعات قانونی"
+
+[contribute]
+other = "مشارکت"

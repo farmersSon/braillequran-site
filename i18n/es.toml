@@ -1,0 +1,68 @@
+[share]
+other = "Compartir"
+
+[share_twitter]
+other = "Compartir en X"
+
+[share_facebook]
+other = "Compartir en Facebook"
+
+[share_linkedin]
+other = "Compartir en LinkedIn"
+
+[share_email]
+other = "Compartir por correo electrónico"
+
+[email]
+other = "Correo electrónico"
+
+[language_menu]
+other = "Seleccionar idioma"
+
+[open_menu]
+other = "Abrir menú"
+
+[close_menu]
+other = "Cerrar menú"
+
+[activate_dark]
+other = "Activar modo oscuro"
+
+[deactivate_dark]
+other = "Desactivar modo oscuro"
+
+[show_list]
+other = "Mostrar como lista"
+
+[show_table]
+other = "Mostrar como tabla"
+
+[lesson_nav]
+other = "Navegación de lecciones"
+
+[prev_lesson]
+other = "Lección anterior"
+
+[next_lesson]
+other = "Lección siguiente"
+
+[resume_lesson]
+other = "Continuar donde lo dejaste"
+
+[show_dots]
+other = "Mostrar puntos Braille"
+
+[hide_dots]
+other = "Ocultar puntos Braille"
+
+[review_notice_label]
+other = "Estado de revisión de la traducción"
+
+[review_notice_text]
+other = "Traducido por IA — aún no revisado por una persona"
+
+[legal]
+other = "Aviso legal"
+
+[contribute]
+other = "Contribuir"

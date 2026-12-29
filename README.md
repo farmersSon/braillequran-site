@@ -2,7 +2,7 @@
 
 A multilingual Hugo static site for [umektumacademy.com](https://umektumacademy.com).
 
-Supports English, Turkish (Türkçe), German (Deutsch), French (Français), Albanian (Shqip), and Arabic (العربية).
+Supports Albanian (Shqip), Arabic (العربية), Bosnian (Bosanski), English, French (Français), German (Deutsch), Indonesian (Bahasa Indonesia), Persian (فارسی), Spanish (Español), Turkish (Türkçe), and Urdu (اردو).
 
 ## Prerequisites
 
@@ -31,16 +31,15 @@ The dev server runs at `http://localhost:1313/` with live reload.
 ```
 config/
   _default/hugo.yaml       # Shared config (languages, menus, params)
+  _default/menus.*.yaml    # Per-language menus
   development/hugo.yaml    # Dev overrides (baseURL → localhost)
   production/hugo.yaml     # Prod overrides (baseURL → umektumacademy.com)
 
 content/
-  en/                      # English content
-  tr/                      # Turkish content
-  de/                      # German content
-  fr/                      # French content
-  sq/                      # Albanian content
-  ar/                      # Arabic content
+  ar/, bs/, de/, en/, es/, fa/, fr/, id/, sq/, tr/, ur/  # Per-language content
+
+data/
+  braille_dots/dots.*.yaml # Localized labels for Braille dots
 
 layouts/
   baseof.html              # Base template (breadcrumbs, dark mode, table/list toggle)
@@ -56,8 +55,7 @@ layouts/
     sections.html          # Auto-lists child sections/pages
 
 i18n/
-  en.toml, tr.toml,       # UI string translations
-  de.toml, fr.toml, sq.toml, ar.toml
+  *.toml                   # UI string translations
 
 themes/ananke/             # Ananke theme (git submodule)
 ```

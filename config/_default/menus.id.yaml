@@ -1,0 +1,16 @@
+main:
+  - name: Beranda
+    pageRef: /
+    weight: 1
+  - name: Catatan Membaca Braille Arab
+    pageRef: /general_reading_notes
+    weight: 4
+  - name: Titik-titik Braille
+    pageRef: /braille_dots
+    weight: 8
+  - name: Semua Simbol Braille
+    pageRef: /all_symbols
+    weight: 7
+  - name: Sistem Kuwait
+    pageRef: /kuwaiti_system
+    weight: 6

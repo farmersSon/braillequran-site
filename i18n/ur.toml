@@ -1,0 +1,68 @@
+[share]
+other = "شیئر کریں"
+
+[share_twitter]
+other = "X پر شیئر کریں"
+
+[share_facebook]
+other = "فیس بک پر شیئر کریں"
+
+[share_linkedin]
+other = "لنکڈ اِن پر شیئر کریں"
+
+[share_email]
+other = "ای میل کے ذریعے شیئر کریں"
+
+[email]
+other = "ای میل"
+
+[language_menu]
+other = "زبان منتخب کریں"
+
+[open_menu]
+other = "مینو کھولیں"
+
+[close_menu]
+other = "مینو بند کریں"
+
+[activate_dark]
+other = "ڈارک موڈ آن کریں"
+
+[deactivate_dark]
+other = "ڈارک موڈ بند کریں"
+
+[show_list]
+other = "فہرست کے طور پر دکھائیں"
+
+[show_table]
+other = "جدول کے طور پر دکھائیں"
+
+[lesson_nav]
+other = "سبق کی نیویگیشن"
+
+[prev_lesson]
+other = "پچھلا سبق"
+
+[next_lesson]
+other = "اگلا سبق"
+
+[resume_lesson]
+other = "جہاں چھوڑا تھا وہاں سے جاری رکھیں"
+
+[show_dots]
+other = "بریل کے نقطے دکھائیں"
+
+[hide_dots]
+other = "بریل کے نقطے چھپائیں"
+
+[review_notice_label]
+other = "ترجمے کے جائزے کی حیثیت"
+
+[review_notice_text]
+other = "مصنوعی ذہانت سے ترجمہ کیا گیا — ابھی انسان نے جائزہ نہیں لیا"
+
+[legal]
+other = "قانونی معلومات"
+
+[contribute]
+other = "حصہ لیں"

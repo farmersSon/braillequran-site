@@ -1,0 +1,16 @@
+main:
+  - name: Početna
+    pageRef: /
+    weight: 1
+  - name: Napomene za čitanje arapskog Braillea
+    pageRef: /general_reading_notes
+    weight: 4
+  - name: Brailleove tačke
+    pageRef: /braille_dots
+    weight: 8
+  - name: Svi Brailleovi simboli
+    pageRef: /all_symbols
+    weight: 7
+  - name: Kuvajtski sistem
+    pageRef: /kuwaiti_system
+    weight: 6

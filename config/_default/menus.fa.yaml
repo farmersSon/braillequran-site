@@ -1,0 +1,16 @@
+main:
+  - name: صفحهٔ اصلی
+    pageRef: /
+    weight: 1
+  - name: نکات خواندن بریل عربی
+    pageRef: /general_reading_notes
+    weight: 4
+  - name: نقطه‌های بریل
+    pageRef: /braille_dots
+    weight: 8
+  - name: همهٔ نمادهای بریل
+    pageRef: /all_symbols
+    weight: 7
+  - name: سامانهٔ کویتی
+    pageRef: /kuwaiti_system
+    weight: 6

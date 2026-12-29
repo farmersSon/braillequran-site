@@ -1,0 +1,16 @@
+main:
+  - name: Inicio
+    pageRef: /
+    weight: 1
+  - name: Notas de lectura del Braille árabe
+    pageRef: /general_reading_notes
+    weight: 4
+  - name: Puntos Braille
+    pageRef: /braille_dots
+    weight: 8
+  - name: Todos los símbolos Braille
+    pageRef: /all_symbols
+    weight: 7
+  - name: Sistema kuwaití
+    pageRef: /kuwaiti_system
+    weight: 6

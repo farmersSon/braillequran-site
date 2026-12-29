@@ -1,0 +1,68 @@
+[share]
+other = "Podijeli"
+
+[share_twitter]
+other = "Podijeli na X"
+
+[share_facebook]
+other = "Podijeli na Facebooku"
+
+[share_linkedin]
+other = "Podijeli na LinkedInu"
+
+[share_email]
+other = "Podijeli putem e-pošte"
+
+[email]
+other = "E-pošta"
+
+[language_menu]
+other = "Odaberi jezik"
+
+[open_menu]
+other = "Otvori meni"
+
+[close_menu]
+other = "Zatvori meni"
+
+[activate_dark]
+other = "Uključi tamni način"
+
+[deactivate_dark]
+other = "Isključi tamni način"
+
+[show_list]
+other = "Prikaži kao listu"
+
+[show_table]
+other = "Prikaži kao tabelu"
+
+[lesson_nav]
+other = "Navigacija kroz lekcije"
+
+[prev_lesson]
+other = "Prethodna lekcija"
+
+[next_lesson]
+other = "Sljedeća lekcija"
+
+[resume_lesson]
+other = "Nastavi gdje si stao"
+
+[show_dots]
+other = "Prikaži Brailleove tačke"
+
+[hide_dots]
+other = "Sakrij Brailleove tačke"
+
+[review_notice_label]
+other = "Status pregleda prevoda"
+
+[review_notice_text]
+other = "Prevedeno umjetnom inteligencijom — još nije pregledao čovjek"
+
+[legal]
+other = "Pravne informacije"
+
+[contribute]
+other = "Doprinesi"

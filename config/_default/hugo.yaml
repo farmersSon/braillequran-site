@@ -64,6 +64,53 @@ languages:
       description: "تعلّم قراءة القرآن الكريم بطريقة برايل"
       ogLocale: "ar_SA"
 
+  id:
+    label: Bahasa Indonesia
+    weight: 7
+    title: "Akademi Ummu Mektum"
+    contentDir: content/id
+    params:
+      description: "Belajar membaca Al-Qur'an yang Mulia dengan Braille"
+      ogLocale: "id_ID"
+
+  ur:
+    label: اردو
+    weight: 8
+    title: "ام المکتوم اکیڈمی"
+    contentDir: content/ur
+    direction: rtl
+    params:
+      description: "قرآن کریم کو بریل میں پڑھنا سیکھیں"
+      ogLocale: "ur_PK"
+
+  bs:
+    label: Bosanski
+    weight: 9
+    title: "Akademija Ummu Mektum"
+    contentDir: content/bs
+    params:
+      description: "Naučite čitati Plemeniti Kur'an na Brailleovom pismu"
+      ogLocale: "bs_BA"
+
+  es:
+    label: Español
+    weight: 10
+    title: "Academia Ummu Mektum"
+    contentDir: content/es
+    params:
+      description: "Aprende a leer el Sagrado Corán en Braille"
+      ogLocale: "es_ES"
+
+  fa:
+    label: فارسی
+    weight: 11
+    title: "آکادمی ام مکتوم"
+    contentDir: content/fa
+    direction: rtl
+    params:
+      description: "خواندن قرآن کریم را با بریل بیاموزید"
+      ogLocale: "fa_IR"
+
 params:
   background_color_class: "bg-dark-blue"
   ananke:
